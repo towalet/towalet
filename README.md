@@ -6,7 +6,7 @@
 
 I build web apps, backend systems, cloud deployments, and tools for real-world use.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-BeatScan-blue?style=for-the-badge)](https://beatscan.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Towa-blue?style=for-the-badge)](https://towa-os.pages.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-towalet-black?style=for-the-badge&logo=github)](https://github.com/towalet)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/avydysh/)
 
