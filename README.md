@@ -82,6 +82,38 @@ A backend system for tracking SaaS usage, API limits, and billing-style reports.
 
 ---
 
+### NO AUDIO  
+
+A music software brand focused on building modern audio tools and VST-style plugin concepts for producers.
+
+**Built with / exploring:** Web development, plugin licensing, audio product design, JavaScript, backend systems
+
+**Focus areas:**
+
+- Account-based plugin access
+- Product download flow
+- License ownership system
+- Minimal audio software branding
+- Producer-focused tool design
+
+---
+
+### PatchPath  
+
+An AI-powered deployment-readiness checker for software projects.
+
+**Built with / planning:** Python, AI APIs, GitHub integration, cloud deployment tools
+
+**Focus areas:**
+
+- Repository analysis
+- Deployment issue detection
+- Architecture review
+- Human-readable project reports
+- Developer tooling for real-world deployment
+
+---
+
 ## What I'm Focused On
 
 - Cloud deployment
@@ -89,9 +121,13 @@ A backend system for tracking SaaS usage, API limits, and billing-style reports.
 - API security
 - Scalable databases
 - SaaS products
+- Music technology
+- AI developer tools
 - Clean project documentation
 
 ---
+
+
 
 ### Building useful software, one project at a time.
 
