@@ -129,6 +129,8 @@ An AI-powered deployment-readiness checker for software projects.
 
 
 
+<div align="center">
+
 ### Building useful software, one project at a time.
 
 </div>
